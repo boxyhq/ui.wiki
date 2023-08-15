@@ -1,5 +1,5 @@
 
-## Mitosis build errors
+## Build errors
 
 ### build resulted in the below warning/log:
 
