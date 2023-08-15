@@ -1,7 +1,7 @@
-Mitosis Runbook
-Mitosis build
 
-### ❌: build resulted in the below warning/log:
+## Mitosis build errors
+
+### build resulted in the below warning/log:
 
 Could not replace Identifier with nothing.
 
@@ -15,7 +15,7 @@ Could not replace Identifier with nothing.
       {...props}>
 
 :white_check_mark: Happens due to props spread. Change it to spreading from specific prop key
-### ❌: build resulted in the below error:
+### build resulted in the below error:
 
 Could not parse file: src/shared/icons/LinkIcon.lite.tsx
 /Users/aswin/Code/ui/node_modules/gluegun/build/index.js:15
@@ -25,7 +25,7 @@ Error: Could not parse JSX
 
 
 :white_check_mark: Happens due to absence of default export. Use export default syntax.
-### ❌: build resulted in the below error:
+### build resulted in the below error:
 
 Could not JSON5 parse object:
  function copyToClipboard(text: string) {
@@ -39,7 +39,7 @@ Could not parse file: src/shared/ClipboardButton/index.lite.tsx
 SyntaxError: JSON5: invalid character 'u' at 1:2
 
 :white_check_mark: Happens because the copyToClipboard is defined outside the component. Fix: Move it inside useStore 
-### ❌: build resulted in the BABEL_TRANSFORM_ERROR error:
+### build resulted in the BABEL_TRANSFORM_ERROR error:
 
 
 TypeError: unknown: Cannot read properties of undefined (reading 'name')
@@ -92,7 +92,7 @@ Vue3
 
 Error: src/shared/icons/LinkIcon.vue(2,4): error TS2345: Argument of type '{ style?: unknown; class?: unknown; key?: string | number | symbol | undefined; ref?: VNodeRef | undefined; ref_for?: boolean | undefined; ref_key?: string | undefined; onVnodeBeforeMount?: VNodeMountHook | VNodeMountHook[] | undefined; ... 9 more ...; stroke: string; }' is not assignable to parameter of type 'SVGAttributes & ReservedProps & Record<string, unknown>'. 
 
-### ❌: Above error occurs with below generated code for vue. The original mitosis source code has (props: SVGProps) and {...props} which then causes the vue generator to drop the type completely.
+### Above error occurs with below generated code for vue. The original mitosis source code has (props: SVGProps) and {...props} which then causes the vue generator to drop the type completely.
 
  <svg
     xmlns="http://www.w3.org/2000/svg"
