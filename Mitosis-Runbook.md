@@ -107,6 +107,8 @@ Error: src/shared/icons/LinkIcon.vue(2,4): error TS2345: Argument of type '{ sty
 ✅ : In mitosis source, map the props to a member key, and then spread e.g., props: { svgElmtProps: SVGProps } 
 
   ### Build resulted in the below error for Svelte
+![Screenshot 2023-08-03 at 1 27 57 PM](https://github.com/boxyhq/ui/assets/3107922/1dad9c6e-8aaf-4cc7-ba91-1cda765c9241)
+
   :white_check_mark: Happens because if you have an inline function in the jsx of a .lite.tsx file it should be wrapped in a single line instead of multiple lines
 Eg: 
 
