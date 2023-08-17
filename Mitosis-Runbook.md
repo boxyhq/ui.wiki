@@ -124,4 +124,4 @@ Slot usage should be avoided until https://github.com/BuilderIO/mitosis/pull/110
 
 ### Callbacks in JSX
 
-Be wary of naming callback props starting with on . Mitosis will parse it incorrectly into event based function.
+Be wary of naming callback props starting with `on` . Mitosis will parse it incorrectly into event based function.
