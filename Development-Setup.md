@@ -34,8 +34,9 @@
    cd ~/Code/saas-starter-kit && npm uninstall @boxyhq/react-ui && npm i --save-exact --registry http://localhost:4873/ @boxyhq/react-ui@$VERSION
    rm -rf .next
    ```
+
 #### 2. Making a new release.
-     - After local testing and making sure all changes are done, merge the PR into main branch.
-     - Bump up the version in the main branch.
-     - Merge main into release
-     - Make a new release under https://github.com/boxyhq/ui/releases
+- After local testing and making sure all changes are done, merge the PR into main branch.
+- Bump up the version in the main branch.
+- Merge main into release
+- Make a new release under https://github.com/boxyhq/ui/releases
