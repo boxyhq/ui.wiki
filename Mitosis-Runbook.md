@@ -87,6 +87,19 @@ If the element is a table and cant fit in a single line use the below syntax
 ✅ Can also happen if some computation is done within jsx based on props    
 
 ## Framework specific
+Vue2
+
+[vite:vue2] [@vue/compiler-sfc] Unexpected token, expected "," (27:8)
+
+/home/runner/work/ui/ui/vue2/src/shared/Paginate/index.vue
+50 |  offset.value = _offsetFromBrowserQS;
+51 |  typeof props.reFetch === 'function' && props.reFetch({
+52 |    offset.value: _offsetFromBrowserQS,
+   |          ^
+53 |    limit: props.itemsPerPage ?? ITEMS_PER_PAGE_DEFAULT
+54 |  });
+
+✅ Look for variable names that are same as a state key.
 
 Vue3
 
