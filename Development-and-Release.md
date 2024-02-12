@@ -15,7 +15,7 @@
 - Make the required changes in `src/` folder.
 - Before building, ensure that verdaccio is running locally: simply run `verdaccio` from the command line.
 - Run the below shell script to build and publish (to the local verdaccio registry) the react package.
-   > Before running make sure the VERSION in the script and that in the [react/package.json](https://github.com/boxyhq/ui/blob/ca987491a498034f16b9fecfc33f8307ed0da4c8/react/package.json#L4) are set to the same value (you can use the next version after the main version [here](https://github.com/boxyhq/ui/blob/ca987491a498034f16b9fecfc33f8307ed0da4c8/package.json#L3)). This is only for local. Don't push the version changes to the PR branch. 
+   > Before running make sure the VERSION in the script and that in the [react/package.json](https://github.com/boxyhq/ui/blob/ca987491a498034f16b9fecfc33f8307ed0da4c8/react/package.json#L4) are set to the same value (you can use the next version after the main version [here](https://github.com/boxyhq/ui/blob/main/package.json#L3)). This is only for local. Don't push the version changes to the PR branch. 
 Also don't forget to tweak the script based on your local folder structure.
    ```zsh
    #!/bin/zsh -ex
