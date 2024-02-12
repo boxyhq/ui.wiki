@@ -2,7 +2,11 @@
 
 ### Prerequisites
 - Node.js
-- Verdaccio (local npm registry) - `npm install --global verdaccio`
+- Verdaccio (local npm registry) - `npm install --global verdaccio`. 
+  On initial run you will need to create a registry user as shown below:
+  ```bash
+   npm adduser --registry http://localhost:4873 # creates a new user for local registry and saves the creds to ~/.npmrc
+  ```
 
 ### Development
 
